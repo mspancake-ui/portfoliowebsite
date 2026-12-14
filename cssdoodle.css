@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+}
+
+#board {
+    /* background-color: green; */
+    background-image: url("./librarty.jpg");
+    border: 5px solid rgb(70, 26, 56);
+    border-radius: 10px;
+}
+
+#boardstyle {
+
+}
+
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.game-wrapper {
+    position: relative;
+  display: inline-block;
+}
+
+
+.pixel-btn {
+position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 10px 14px;
+  background-color: rgb(250, 238, 248);
+  color: rgb(87, 43, 83);
+  border: 3px solid rgb(70, 26, 56);
+  border-radius: 6px;
+  box-shadow: 0 4px 0 rgb(70, 26, 56);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.game-end {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+    transform: translate(-50%, -50%);
+    width: 75%;
+    padding: 25px 15px;
+    background-color: rgb(250, 238, 248);
+    color: rgb(87, 43, 83);
+    border: 3px solid rgb(70, 26, 56);
+    border-radius: 10px;
+    box-shadow: 0 5px 0 rgb(70, 26, 56);
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: center;
+    box-sizing: border-box;
+}
