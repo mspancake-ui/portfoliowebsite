@@ -10,8 +10,51 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
         <script src="doodle.js"></script>
+        <script src="script.js"></script>
     </head>
     <body>
+          <!-- ====================================
+             NAVIGATION
+             ==================================== -->
+
+        <nav>
+
+            <div class="nav-buttons">
+
+                <a href="#projects">
+                    About Me!
+                </a>
+
+                <a href="#contact">
+                    Contact Me?
+                </a>
+
+                <a href="webproj.html">
+                Projects!
+                </a>
+                
+            </div>
+
+
+            <div class="theme-switcher">
+
+                <span>DARK</span>
+
+                <button
+                    class="toggler"
+                    id="theme-toggle"
+                    aria-label="Toggle dark and light mode"
+                    type="button"
+                >
+                    <span class="circle"></span>
+                </button>
+
+                <span>LIGHT</span>
+
+            </div>
+
+        </nav>
+
        <div class="game-wrapper">
   <canvas id="board"></canvas>
   <div id="score-box" class="pixel-btn press-start-2p-regular">0</div>
