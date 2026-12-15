@@ -1,76 +1,56 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport", content="width=device-width, initial-scale=1.0">
-        <title> Doodle Jump!</title>
-          <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="cssdoodle.css">
-       <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-        <script src="doodle.js"></script>
-        <script src="script.js"></script>
-    </head>
-    <body>
-          <!-- ====================================
-             NAVIGATION
-             ==================================== -->
 
-        <nav>
+<body>
 
-            <div class="nav-buttons">
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-buttons">
 
-                <a href="#projects">
-                    About Me!
-                </a>
+            <a href="#projects">About Me!</a>
 
-                <a href="#contact">
-                    Contact Me?
-                </a>
+            <a href="#contact">Contact Me?</a>
 
-                <a href="webproj.html">
-                Projects!
-                </a>
-                
-            </div>
+            <a href="webproj.html">Projects!</a>
+
+        </div>
+
+        <div class="theme-switcher">
+
+            <span>DARK</span>
+
+            <button
+                class="toggler"
+                id="theme-toggle"
+                aria-label="Toggle dark and light mode"
+                type="button"
+            >
+                <span class="circle"></span>
+            </button>
+
+            <span>LIGHT</span>
+
+        </div>
+    </nav>
 
 
-            <div class="theme-switcher">
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
 
-                <span>DARK</span>
-
-                <button
-                    class="toggler"
-                    id="theme-toggle"
-                    aria-label="Toggle dark and light mode"
-                    type="button"
-                >
-                    <span class="circle"></span>
-                </button>
-
-                <span>LIGHT</span>
-
-            </div>
-
-        </nav>
-      
+        <!-- LEFT SIDE: ABOUT / PROCESS -->
         <section class="about">
-
-            <!-- about the game-->
 
             <div class="about-card">
 
-                <h2>
-                   Doodle Jump Process!
-                </h2>
+                <h2>Doodle Jump Process!</h2>
 
                 <p>
-                   AS you can see this is a WIP, but this is my personal take on the classic game, Doodle Jump! Porgrammed in Javascript. 
+                    As you can see, this is a WIP!
+                    This is my personal take on the
+                    classic game, Doodle Jump!
+                    Programmed in JavaScript.
                 </p>
 
                 <p>
-                More about my process: 
+                    More about my process:
                 </p>
 
             </div>
@@ -78,15 +58,35 @@
         </section>
 
 
-       <div class="game-wrapper">
-  <canvas id="board"></canvas>
-  <div id="score-box" class="pixel-btn press-start-2p-regular">0</div>
-  <button id="restart-btn" class="pixel-btn press-start-2p-regular" type="button" hidden>
-    <p>The End! :D</p>
-  </button>
-  <div id="game-over-box" class="game-end press-start-2p-regular"><p>Press SPACE to restart! :D</p>
-</div>
-</div> 
+        <!-- RIGHT SIDE: GAME -->
+        <div class="game-wrapper">
 
-    </body> 
-</html>
+            <canvas id="board"></canvas>
+
+            <div id="score-box"
+                class="pixel-btn press-start-2p-regular">
+                0
+            </div>
+
+            <button
+                id="restart-btn"
+                class="pixel-btn press-start-2p-regular"
+                type="button"
+                hidden
+            >
+                <p>The End! :D</p>
+            </button>
+
+            <div id="game-over-box"
+                class="game-end press-start-2p-regular">
+
+                <p>Press SPACE to restart! :D</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
